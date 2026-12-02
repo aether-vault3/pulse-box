@@ -1,0 +1,2 @@
+-- pulse-box — minimal Lua helper module
+-- Author: @aether-vault3
